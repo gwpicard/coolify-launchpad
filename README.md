@@ -1,3 +1,5 @@
+> **This repository is archived.** Its work continues in [AI Host Kit](https://github.com/gwpicard/ai-host-kit). AI Host Kit replaces the separate Pulumi server launcher with guided hosting setup, deployment and upkeep.
+
 # coolify-launchpad
 
 [![Licence: MIT](https://img.shields.io/github/license/gwpicard/coolify-launchpad)](LICENSE)
